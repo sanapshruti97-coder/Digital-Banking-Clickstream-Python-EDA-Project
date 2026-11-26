@@ -1,0 +1,2 @@
+sessions,unique_customers,conversions,conversion_rate_pct,avg_duration_seconds,avg_events_per_session
+30000,16400,7443,24.81,232.89,3.81

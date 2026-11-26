@@ -1,0 +1,4 @@
+duration_segment,sessions,conversions,avg_duration_seconds,conversion_rate_pct
+Medium (2–5 min),15046,1988,205.82,13.21
+Long (5+ min),8678,5453,393.41,62.84
+Short (<2 min),6276,2,75.83,0.03

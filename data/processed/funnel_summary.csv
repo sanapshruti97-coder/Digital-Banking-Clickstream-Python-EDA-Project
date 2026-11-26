@@ -1,0 +1,7 @@
+journey_step,event_name,sessions,step_conversion_rate_pct,overall_reach_pct,dropoff_from_previous
+1,login,30000,100.0,100.0,0
+2,product_view,28138,93.79,93.79,1862
+3,application_start,22539,80.1,75.13,5599
+4,details_entered,15650,69.44,52.17,6889
+5,verification,10422,66.59,34.74,5228
+6,application_submitted,7443,71.42,24.81,2979
